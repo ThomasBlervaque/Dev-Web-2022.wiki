@@ -4,20 +4,20 @@
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-[nom étud 1] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
+Blervaque Thomas | [pseudo] | [Lien US] | [Lien US] 
+Arnaud Piret | [pseudo] | [Lien US] | [Lien US] 
+Folly Serge KOUVAHE| [pseudo] | [Lien US] | [Lien US] 
+Victor Hurt | [pseudo] | [Lien US] | [Lien US] 
 
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
+L’objectif de notre projet est d’offrir un site web pour le festival du RockAndTroll. Ce site contiendra une page d’accueil avec une description de l’événement (date, heure, adresse…), une page line-up pour voir les différents groupes présents avec leurs heures et jours de prestations, une page d’achat des tickets en ligne.
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
+* Backend : NodeJs
+* Frontend : ReactJs
 * ... 
 
 ## Site du projet
