@@ -6,7 +6,7 @@
 
 # Backend
 
-**[Technologie choisie]**
+**[NodeJs]**
 
 1. Justification du choix 
 
@@ -49,7 +49,7 @@ Exemples de ce qu'il ne faut pas faire :
 
 # Frontend 
 
-**[Technologie(s) choisie(s)]**
+**[ReactJs]**
 
 1. Justification du choix du framework JS
 
