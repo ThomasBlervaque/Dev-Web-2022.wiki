@@ -1,13 +1,13 @@
 # Description générale du projet
 
-1. Contexte
+###  1. Contexte
    Notre projet a comme objectif la réalisation d'un site web pour une festival de rock ( Rock and Troll ) 
 
 
-2. Présentation du client et de son domaine d'activité
+###  2. Présentation du client et de son domaine d'activité
    Nos clients sont les organisateurs du RockAndTroll, qui est un ASBL, le domaine d'activité est l'événementielle.
 
-3. Description du besoin
+###  3. Description du besoin
    Les besoins sont : Un site web fonctionnelle avec une bonne ergonomie
                       Une page d'accueil avec une description de l'évènement.
                       Une page web avec un moyen d'acheter des tickets pour l'événement.
@@ -16,20 +16,20 @@
                       
                       
                       
-4. Objectif / valeur ajoutée du projet pour le client
+ ### 4. Objectif / valeur ajoutée du projet pour le client
    
 
-5. Contraintes
+ ### 5. Contraintes
 
 # Contacts avec le client
 
-1. Organisation des interactions
+### 1. Organisation des interactions
    Nous avons prévu d'avoir un contact avec le client une fois toutes les deux semaines. Une réunion en face à face aura lieux, nous pourrons leurs 
    montrer l'avancement du projet et ils pourront nous faire des remarques, nous noterons ces remarques et les appliquerons à notre site web.
 
-2. Compte-rendu des contacts avec le client
+### 2. Compte-rendu des contacts avec le client
 
-3. Compte-rendu des contacts avec le client
+### 3. Compte-rendu des contacts avec le client
 
 
 | Date         | Eléments discutés     | Feedback du client |
