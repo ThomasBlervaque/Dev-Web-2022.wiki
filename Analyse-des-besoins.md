@@ -5,7 +5,7 @@
 
 
 ###  2. Présentation du client et de son domaine d'activité
-   Nos clients sont les organisateurs du RockAndTroll, qui est un ASBL, le domaine d'activité est l'événementielle.
+   Nos clients sont les organisateurs du RockAndTroll, qui est une ASBL, le domaine d'activité est l'événementielle.
 
 ###  3. Description du besoin
    Les besoins sont : Un site web fonctionnelle avec une bonne ergonomie
