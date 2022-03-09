@@ -1,4 +1,4 @@
-# Dev Web - Groupe [XX] - Projet [nom_projet]
+# Dev Web - Groupe D01 - Projet Rock And Troll
 
 ## Membres du groupe
 
