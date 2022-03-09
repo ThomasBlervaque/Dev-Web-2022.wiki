@@ -6,7 +6,7 @@ Nom | Pseudo Github | US décrite | US implémentée
 --- | ------------- | ---------- | -------------- 
 Blervaque Thomas | [pseudo] | [Lien US] | [Lien US] 
 Arnaud Piret | [pseudo] | [Lien US] | [Lien US] 
-Folly Serge KOUVAHE| [pseudo] | [Lien US] | [Lien US] 
+Folly Serge KOUVAHE| [kouvahe81] | [Lien US] | [Lien US] 
 Victor Hurt | [pseudo] | [Lien US] | [Lien US] 
 
 
@@ -16,7 +16,7 @@ L’objectif de notre projet est d’offrir un site web pour le festival du Rock
 
 ## Technologies choisies
 
-* Backend : NodeJs
+* Backend : NodeJs, Express
 * Frontend : ReactJs
 * ... 
 
