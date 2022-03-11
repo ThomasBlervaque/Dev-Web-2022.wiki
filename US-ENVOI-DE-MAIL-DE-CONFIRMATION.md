@@ -1,0 +1,1 @@
+En tant qu'utilisateur je veux recevoir un mail de confirmation après une réservation afin de m'assurer que ma réservation est validée.
