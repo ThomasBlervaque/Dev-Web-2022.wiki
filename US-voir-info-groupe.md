@@ -1,0 +1,1 @@
+En tant qu'utilisateur je veux pouvoir voir les informations sur chaque groupe afin que je puisse me décider à participer au festival en achetant ou non un ticket à travers une reservation
