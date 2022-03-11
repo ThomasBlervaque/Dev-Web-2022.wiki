@@ -6,7 +6,7 @@ Nom | Pseudo Github | US décrite | US implémentée
 --- | ------------- | ---------- | -------------- 
 Blervaque Thomas | [pseudo] | [Lien US] | [Lien US] 
 Arnaud Piret | [pseudo] | [Lien US] | [Lien US] 
-Folly Serge KOUVAHE| [kouvahe81] | [Lien US] | [Lien US] 
+Folly Serge KOUVAHE| [kouvahe81] | [https://github.com/ThomasBlervaque/Dev-Web-2022/wiki/US-ACCES-PANIER] | [Lien US] 
 Victor Hurt | [pseudo] | [Lien US] | [Lien US] 
 
 
