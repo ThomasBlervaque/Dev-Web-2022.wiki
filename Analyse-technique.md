@@ -10,13 +10,24 @@
 
 1. Justification du choix 
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
+[Nous avons choisis Node JS
+- "parce qu'il se base sur JavaScript que nous avons étudié en 1ere année"
+- "parce qu'il permet d'utiliser un seul langage côté Backend et Frontend"
+- "parce qu'il est rapide:
+     - Utilisant JS dans le Backend, l'exécution des codes est rapide. 
+     - Il peut fonctionner avec le moteur V8 de Google ce qui accroit encore plus sa vitesse
+     - Etant un programme à thread unique, l'outil offre de nombreuse options telles que des méthodes de rappel et des boucles d'évènements pour gérer plusieurs clients simultanés; ce qui peut aider à supprimer le temps d'attente dans les processus serveur.
+Parlant de rapidité il faut souligner qu'il est non bloquant
+- "parce qu'il est une solution idéale pour une application Simple Page Application (SPA) comme c'est le notre"
+- "parce qu'il permet la mise à jour instantanée  Real Time Application (RTA) pour un besoin futur de notre site web"
+- "parce qu'il est flexible car il n'a pas beaucoup de fonctionnalité intégrée vu qu'il est basé sue le JavaScript"
+- " parce qu'il permet de faire des services côtés serveurs (API) c'est une alternative à Java, PHP, Python"
 
-Exemples de ce qu'il ne faut pas faire : 
-"Nous avons choisi Django" 
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
+- "Node JS n'est pas indiqué dans l'utilisation d'une plate-forme en terme de calcul lourd car il est gourmand en CPU"
+- "Node JS n'est pas recommandée pour les base de données relationnelles"
+
+source: https://www.software-developer-india.com/fr/avantages-et-inconvenients-de-node-js/ et vidéo Youtube
+
 
 2. Organisation du code
 
