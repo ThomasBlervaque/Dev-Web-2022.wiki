@@ -10,23 +10,17 @@
 
 1. Justification du choix 
 
-[Nous avons choisis Node JS
-- "parce qu'il se base sur JavaScript que nous avons étudié en 1ere année"
-- "parce qu'il permet d'utiliser un seul langage côté Backend et Frontend"
-- "parce qu'il est rapide:
-     - Utilisant JS dans le Backend, l'exécution des codes est rapide. 
-     - Il peut fonctionner avec le moteur V8 de Google ce qui accroit encore plus sa vitesse
-     - Etant un programme à thread unique, l'outil offre de nombreuse options telles que des méthodes de rappel et des boucles d'évènements pour gérer plusieurs clients simultanés; ce qui peut aider à supprimer le temps d'attente dans les processus serveur.
-Parlant de rapidité il faut souligner qu'il est non bloquant
-- "parce qu'il est une solution idéale pour une application Simple Page Application (SPA) comme c'est le notre"
-- "parce qu'il permet la mise à jour instantanée  Real Time Application (RTA) pour un besoin futur de notre site web"
-- "parce qu'il est flexible car il n'a pas beaucoup de fonctionnalité intégrée vu qu'il est basé sue le JavaScript"
-- " parce qu'il permet de faire des services côtés serveurs (API) c'est une alternative à Java, PHP, Python"
+* NodeJs est une technologie simple à prendre en main de base, utilisation le langage Javascript. Ayant déjà développer en javascript par le passé, cela nous permet de ne pas devoir réapprendre tout un nouveau langage et nous offre un gain de temps de développement.
 
-- "Node JS n'est pas indiqué dans l'utilisation d'une plate-forme en terme de calcul lourd car il est gourmand en CPU"
-- "Node JS n'est pas recommandée pour les base de données relationnelles"
+* Le fait d'utiliser pour le frontend et le backend deux technologies Javascript nous permet la réutilisation de code et une division des tâches plus simple au sein du groupe.
 
-source: https://www.software-developer-india.com/fr/avantages-et-inconvenients-de-node-js/ et vidéo Youtube
+* NodeJs est apprécié pour sa rapidité. Il utilise la version 8 du moteur développé par google qui permet de compiler très rapidement le javascript en code machine natif. Les tâches interagissant avec une base de données, les lectures/écritures dans les fichiers et les connexions réseaux sont plus rapide avec NodeJs plutôt qu'avec leurs concurrents.
+
+* NodeJs possède une communauté très active, ce qui permet de trouver facilement et rapidement des solutions lorsque nous nous heurtons à un obstacle. De plus, NodeJs possède un gestionnaire de Node package (NPM) comprenant plus de 50 000 modules ce qui permet aux développeur de construire les solutions les plus efficace possible. Le NPM maintint les modules isolés des autres projets, ce qui permet d'éviter les conflits de version.
+
+* NodeJs permet d'avoir des performances optimales. Le fonctionnement de NodeJs est basé sur une boucle événementielle lui permettant de supporter de fortes montées en charge. L'utilisation de NodeJs en tant que serveur web permet de traiter un gros volume de requêtes simultanément de manière efficace.
+
+* NodeJS est une technologie stable qui est utilisé et éprouvée par des géants du web tel que Netflix, Trello, Paypal, LinkedIn, Walmart,... Une politique stricte concernant les mise à jour et le suivi de version en font une technologie stable et solide.
 
 
 2. Organisation du code
@@ -63,6 +57,16 @@ source: https://www.software-developer-india.com/fr/avantages-et-inconvenients-d
 **ReactJs**
 
 1. Justification du choix du framework JS
+
+* ReactJs est doté d'une grande flexibilité et de bonne performances grâce à l'utilisation d'un DOM virtuel permettant au navigateur de ne se mettre à jour qu'en cas de besoin. React a l'avantage de limiter les interactions avec celui-ci.
+
+* ReactJs n'impose pas de bibliothèque spécifique pour la data, il n'est que la partie "Vue" de l'interface. Cela permet une plus grande liberté dans les choix concernant la structure de l'interface.
+
+* La communauté autour de ReactJs est bien plus grande que celle de ses concurrents, donc en cas de problème, trouver une solution en ligne, ou trouver un autre aide sera très rapide et facile. La grande communauté apporte aussi beaucoup de librairies compatibles, et de conseils de développement.
+
+* React utilise une syntaxe spéciale appelée JSX qui permet de mixer l'HTML et le javascript. Cette syntaxe permet d'écrire facilement d'écrire nos composants.
+
+* ReactJs permet de produire du code simple à lire et donc à comprendre. Cela permet de déterminer facilement quelles sont les fonctionnalités de notre application et donc aide à simplifier la maintenance de l'application. Cela rend également plus facile l'expansion des projets en React dans le temps.
 
 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
