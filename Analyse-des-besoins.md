@@ -17,9 +17,12 @@
                       
                       
  ### 4. Objectif / valeur ajoutée du projet pour le client
-   
+Faciliter le processus de réservation et d'accès aux informations du festival.
 
  ### 5. Contraintes
+- Moyen de payement sécurisé 
+- Manque de clarté des besoins du client
+- 
 
 # Contacts avec le client
 
@@ -35,7 +38,7 @@
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
 |10-02-2022    |Création du site web   |Elément à absolument avoir sur le site|
-|              |                       |                    |
+|5-03-2022     |Maquette               |Content du résultat |
 |              |                       |                    |
 
 
