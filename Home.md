@@ -35,7 +35,7 @@ L’objectif de notre projet est d’offrir un site web pour le festival du Rock
 
 # Organisation du groupe
 
-[Présentation de la manière dont votre groupe s'organise : réunions, communications, ...]
+Deux réunions par semaine, une le mercredi et une le week-end.
 
 
 # Outils utilisés
@@ -46,7 +46,7 @@ L’objectif de notre projet est d’offrir un site web pour le festival du Rock
 
 ## Gestionnaire de tâches
 
-[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]
+Nous utilisons 
 
 ## Autres outils
 
