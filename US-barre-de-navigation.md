@@ -11,7 +11,7 @@ exemple : Accueil , Line-up , Achat Ticket et contact.
 Ces partie seront cliquable et renverront vers leurs page respective afin de permettre à l’utilisateur de  naviguer facilement entre les différentes pages du site .
 
 ## critères d’acceptation :
-      -le bandeau doit comprendre plusieurs partie.
-      - chaque partie doit pouvoir détecté un click de l’utilisateur .
-      - une fois cliquées , l’utilisateur sera redirigée vers une autre page.
-      - si l’utilisateur clic sur le lien de la page qu’il consulte actuellement , rien se passe.  
+- le bandeau doit comprendre plusieurs partie.
+- chaque partie doit pouvoir détecté un click de l’utilisateur .
+- une fois cliquées , l’utilisateur sera redirigée vers une autre page.
+- si l’utilisateur clic sur le lien de la page qu’il consulte actuellement , rien se passe.  
