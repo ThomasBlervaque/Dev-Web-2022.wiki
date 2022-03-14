@@ -10,9 +10,9 @@
 
 1. Justification du choix 
 
-* NodeJs est une technologie simple à prendre en main de base, utilisation le langage Javascript. Ayant déjà développer en javascript par le passé, cela nous permet de ne pas devoir réapprendre tout un nouveau langage et nous offre un gain de temps de développement.
+* NodeJs est une technologie simple à prendre en main (utilisation du langage Javascript). Ayant déjà développer en javascript par le passé, cela nous permet de ne pas devoir réapprendre tout un nouveau langage et nous offre un gain de temps de développement.
 
-* Le fait d'utiliser pour le frontend et le backend deux technologies Javascript nous permet la réutilisation de code et une division des tâches plus simple au sein du groupe.
+* Le fait d'utiliser des technologies Javascript pour le frontend et le backend nous permet la réutilisation de code et une division des tâches plus simple au sein du groupe.
 
 * NodeJs est apprécié pour sa rapidité. Il utilise la version 8 du moteur développé par google qui permet de compiler très rapidement le javascript en code machine natif. Les tâches interagissant avec une base de données, les lectures/écritures dans les fichiers et les connexions réseaux sont plus rapide avec NodeJs plutôt qu'avec leurs concurrents.
 
@@ -64,7 +64,7 @@
 
 * La communauté autour de ReactJs est bien plus grande que celle de ses concurrents, donc en cas de problème, trouver une solution en ligne, ou trouver un autre aide sera très rapide et facile. La grande communauté apporte aussi beaucoup de librairies compatibles, et de conseils de développement.
 
-* React utilise une syntaxe spéciale appelée JSX qui permet de mixer l'HTML et le javascript. Cette syntaxe permet d'écrire facilement d'écrire nos composants.
+* React utilise une syntaxe spéciale appelée JSX qui permet de mixer l'HTML et le javascript. Cette syntaxe permet d'écrire facilement nos composants.
 
 * ReactJs permet de produire du code simple à lire et donc à comprendre. Cela permet de déterminer facilement quelles sont les fonctionnalités de notre application et donc aide à simplifier la maintenance de l'application. Cela rend également plus facile l'expansion des projets en React dans le temps.
 
