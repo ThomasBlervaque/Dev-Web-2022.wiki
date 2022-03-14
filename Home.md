@@ -4,7 +4,7 @@
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-Blervaque Thomas | [pseudo] | [Lien US] | [Lien US] 
+Blervaque Thomas | ThomasBlervaque | [Lien US] | [Lien US] 
 Arnaud Piret | arnaudpiret | https://github.com/ThomasBlervaque/Dev-Web-2022/wiki/US-barre-de-navigation | [Lien US] 
 Folly Serge KOUVAHE| @kouvahe81 | [Lien US](https://github.com/ThomasBlervaque/Dev-Web-2022/wiki/US-ACCES-PANIER) | [Lien US] 
 Victor Hurt | [pseudo] | [Lien US] | [Lien US] 
