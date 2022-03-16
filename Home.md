@@ -6,7 +6,7 @@ Nom | Pseudo Github | US décrite | US implémentée
 --- | ------------- | ---------- | -------------- 
 Blervaque Thomas | ThomasBlervaque | https://github.com/ThomasBlervaque/Dev-Web-2022/wiki/US4:-Page-d'accueil | [Lien US] 
 Arnaud Piret | arnaudpiret | https://github.com/ThomasBlervaque/Dev-Web-2022/wiki/US-barre-de-navigation | [Lien US] 
-Folly Serge KOUVAHE| @kouvahe81 | [Lien US](https://github.com/ThomasBlervaque/Dev-Web-2022/wiki/US-ACCES-PANIER) | [Lien US] 
+Folly Serge KOUVAHE| kouvahe81 | [Lien US](https://github.com/ThomasBlervaque/Dev-Web-2022/wiki/US-ACCES-PANIER) | [Lien US] 
 Victor Hurt | [pseudo] | [Lien US] | [Lien US] 
 
 
@@ -16,7 +16,7 @@ L’objectif de notre projet est d’offrir un site web pour le festival du Rock
 
 ## Technologies choisies
 
-* Backend : NodeJs, Express
+* Backend : NodeJs, Express, MongoDB
 * Frontend : ReactJs
 * ... 
 
