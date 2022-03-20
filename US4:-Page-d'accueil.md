@@ -1,15 +1,70 @@
+# Description, intérêt et objectif
+
 En tant qu’utilisateur, je souhaite, lors de mon accès au site, arriver sur une page d’accueil afin d’avoir accès à toutes les fonctionnalités du site.
 Cette page d’accueil sera une page vitrine contenant toutes les informations concernant le festival. (Adresse, date, présentation du RockAndTroll, …)
 Elle contiendra également la barre de navigation permettant de naviguer sur le site.
 Le design de la page sera au couleur du festival.
 
 
-Scénario :
-Lorsque l'utilisateur accède au site cette page s’affiche en premier et il peut accéder au reste du site via cette page.
+# Critères d'acceptation
 
-Description :
-En entrant l’url du site web, nous arrivons à la page d’accueil du site ressemblant à la maquette ci-dessous. Cette page d’accueil sert de vitrine au site et présente des photos du festival, des dates, la localisation, et une petite description du festival.
+Cette page doit être la première chose visible lorsqu'on rentre l'url.
+Cette page doit contenir la banderole du festival et les 3 images présentent sur la maquette.
+Cette page doit contenir une description textuel du festival. 
 
-Maquettes:
+## Validations fonctionnelles spécifiques à la US
+
+Lorsque l'utilisateur rentre l'url du site dans sa barre de navigation de son navigateur il est redirigé vers la page d'accueil.
+
+
+## Validations génériques
+
+[Les critères choisis par votre équipe et applicables à toutes vos US. 
+
+Par ex :
+
+* La US est couverte par plusieurs tests unitaires, et tous les tests passent
+* Le taux de couverture de test de la US est de min XX %
+* Le client a testé lui-même la US et l'a validée
+* Au moins un autre développeur a fait une "review de code"
+* Le code de la US est déployé sur la branche production
+* La documentation de la US est réalisée
+* ... ]
+
+
+# Apparence / Layout
+
+## Emplacement
+[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+
+## Maquettes
+
 ![Capture d’écran 2022-03-12 181450](https://user-images.githubusercontent.com/64147824/158027865-140a9db1-e568-4cbf-89ad-19ad820ae1c9.png)
 
+# Dépendances techniques
+
+## Prérequis
+
+Le back-end doit être fonctionnel 
+ 
+## Utilisation de l'API
+
+[Liste des endpoints de l'API utilisés]
+
+## Librairies
+
+Aucune librairies n'est nécessaire pour implémenter cette us 
+
+## Impact sur la DB
+
+Cette US utilisera la DB en lecture pour récupérer les images présentent sur la page d'accueil.
+
+# Découpage en tâches
+
+- Tâche 1
+- Tâche 2
+... 
+
++ Estimation du temps de réalisation
+
+Cette US devrait mettre 6 heures à être réalisé
