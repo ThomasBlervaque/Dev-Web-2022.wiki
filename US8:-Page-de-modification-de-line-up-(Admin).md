@@ -5,7 +5,6 @@ En tant qu’administrateur je souhaite pouvoir accéder à une page pour modifi
 
 # Critères d'acceptation
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
 La page sera accessible via un bouton modifier line-up sera présent sur la page line-up que si l'utilisateur est connecté en mode admin.
 Les photos, Nom de groupe, Date et heure pourront être modifiés sur cette page.
 
