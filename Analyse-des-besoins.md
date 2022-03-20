@@ -43,7 +43,7 @@ Faciliter le processus de réservation et d'accès aux informations du festival.
 
 
 
-# [Backlog](https://github.com/EphecLLN/Dev-Web-2022/wiki/Backlog)
+# [Backlog](https://github.com/ThomasBlervaque/Dev-Web-2022/wiki/Backlog)
 
 # Conception de l'UI
 
