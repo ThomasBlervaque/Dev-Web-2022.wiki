@@ -1,10 +1,10 @@
 # Liste des utilisateurs
 
-* Administrateur : [Explication du métier]
+* Administrateur : Il aura un accès privilégié. Il pourra modifier la line-up quand il sera connecté et voir le nombre de tickets restant.  
 
-* Utilisateur enregistré : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Utilisateur enregistré : Il pourra acheter ses tickets et voir une liste de son/ses tickets achetés, et aura accès à la line-up et l'accueil.
 
-* Utilisateur : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Utilisateur : Il aura accès à la l'accueil et la line-up mais ne pourra pas acheter de ticket.
 
 # User Stories
 
