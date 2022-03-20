@@ -14,7 +14,8 @@ Cette page doit contenir une description textuel du festival.
 
 ## Validations fonctionnelles spécifiques à la US
 
-Lorsque l'utilisateur rentre l'url du site dans sa barre de navigation de son navigateur il est redirigé vers la page d'accueil.
+Lorsque l'utilisateur rentre l'url du site dans son navigateur il est redirigé vers la page d'accueil.
+Lorsque l'utilisateur clique sur Accueil dans la barre de navigation il est redirigé vers la page d'accueil.
 
 
 ## Validations génériques
@@ -35,7 +36,9 @@ Par ex :
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+
+Entrer l'url dans le navigateur.
+Cliquer sur Accueil dans la barre de navigation
 
 ## Maquettes
 
@@ -45,7 +48,7 @@ Par ex :
 
 ## Prérequis
 
-Le back-end doit être fonctionnel 
+Le back-end doit être fonctionnel.
  
 ## Utilisation de l'API
 
@@ -53,7 +56,7 @@ Le back-end doit être fonctionnel
 
 ## Librairies
 
-Aucune librairies n'est nécessaire pour implémenter cette us 
+Aucune librairies n'est nécessaire pour implémenter cette US.
 
 ## Impact sur la DB
 
