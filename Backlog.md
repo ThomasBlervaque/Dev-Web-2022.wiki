@@ -4,7 +4,7 @@
 
 * Utilisateur enregistré : Il pourra acheter ses tickets et voir une liste de son/ses tickets achetés, et aura accès à la line-up et l'accueil.
 
-* Utilisateur : Il aura accès à la l'accueil et la line-up mais ne pourra pas acheter de ticket.
+* Utilisateur : Il aura accès à l'accueil et la line-up mais ne pourra pas acheter de ticket.
 
 # User Stories
 
