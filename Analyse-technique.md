@@ -76,7 +76,7 @@
 
 3. Organisation du code
 
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+![image](https://user-images.githubusercontent.com/64147824/159177333-96e95e94-7014-4aaa-af0f-17f611dc4b07.png)
 
 4. Apparence
 
