@@ -44,9 +44,11 @@
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
 
-# Base de données : [Technologie choisie]
+# Base de données : MongoDB
 
 1. Justification du choix 
+
+
 
 2. Diagrammes
 
