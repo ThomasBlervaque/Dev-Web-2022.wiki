@@ -4,8 +4,8 @@
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-Blervaque Thomas | ThomasBlervaque | https://github.com/ThomasBlervaque/Dev-Web-2022/wiki/US4:-Page-d'accueil | [Lien US] 
-Arnaud Piret | arnaudpiret | https://github.com/ThomasBlervaque/Dev-Web-2022/wiki/US-barre-de-navigation | [Lien US] 
+Blervaque Thomas | ThomasBlervaque | [Lien US]https://github.com/ThomasBlervaque/Dev-Web-2022/wiki/US4:-Page-d'accueil | [Lien US] 
+Arnaud Piret | arnaudpiret | [Lien US]https://github.com/ThomasBlervaque/Dev-Web-2022/wiki/US-barre-de-navigation | [Lien US] 
 Folly Serge KOUVAHE| kouvahe81 | [Lien US](https://github.com/ThomasBlervaque/Dev-Web-2022/wiki/US-ACCES-PANIER) | [Lien US] 
 Victor Hurt | [pseudo] | [Lien US] | [Lien US] 
 
@@ -42,7 +42,7 @@ Deux réunions par semaine, une le mercredi et une le week-end.
 
 ## Git 
 
-[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ...]
+Nous avons 
 
 ## Gestionnaire de tâches
 
