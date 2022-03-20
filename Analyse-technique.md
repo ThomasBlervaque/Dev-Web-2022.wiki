@@ -25,9 +25,9 @@
 
 2. Organisation du code
 
-[
-![image](https://user-images.githubusercontent.com/93136077/159176494-0d82fbd6-41f2-4c0c-96f8-fe789b31a7e3.png)
-]
+
+![image](https://user-images.githubusercontent.com/64147824/159177278-1eaa95da-c142-48e9-8b03-3ddb2b1eb9c3.png)
+
 
 3. Diagramme de classes UML
 
