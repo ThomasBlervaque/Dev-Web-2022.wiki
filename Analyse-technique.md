@@ -33,6 +33,7 @@
 [Explication textuelle du diagramme de classes]
 
 4. Fonctionnement
+
 ![image](https://user-images.githubusercontent.com/93136077/158988069-a3d2988e-f40c-466d-bd05-922e0c27901d.png)
 
 
