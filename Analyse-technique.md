@@ -25,7 +25,9 @@
 
 2. Organisation du code
 
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+[
+![image](https://user-images.githubusercontent.com/93136077/159176494-0d82fbd6-41f2-4c0c-96f8-fe789b31a7e3.png)
+]
 
 3. Diagramme de classes UML
 
