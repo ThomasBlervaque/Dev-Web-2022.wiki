@@ -4,22 +4,20 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+En tant qu’administrateur je souhaite pouvoir accéder à une page pour modifier la line-up existante. Cette page permettra à l’admin de modifier les informations présentent sur la page line-up ( Groupes, Date/Heure, Photo du groupe...)
 
 
 # Critères d'acceptation
 
 [Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+La page sera accessible via un bouton modifier line-up sera présent sur la page line-up que si l'utilisateur est connecté en mode admin.
+Les photos, Nom de groupe, Date et heure pourront être modifiés sur cette page.
+
 
 ## Validations fonctionnelles spécifiques à la US
 
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
+Lorsque l'administrateur désire modifier ou supprimer une informations sur la cette page un pop de confirmation (Ok/Annuler) apparaitra.
 
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
 
 ## Validations génériques
 
@@ -39,7 +37,7 @@ Par ex :
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+Cette US sera accessible via un bouton modifier line-up qui apparaitra si l'utilisateur est connecté avec un compte d'admin. 
 
 ## Maquettes
 
@@ -49,7 +47,8 @@ Par ex :
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+Back-end fonctionnel.
+Page line-up fonctionnel.
 
 ## Utilisation de l'API
 
@@ -61,7 +60,7 @@ Par ex :
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+Cette US utilisera la DB en lecture et écriture.
 
 # Découpage en tâches
 
@@ -70,4 +69,4 @@ Par ex :
 ... 
 
 + Estimation du temps de réalisation
-
+Cette US mettra 10 heures pour être implémenté. 
