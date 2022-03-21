@@ -7,6 +7,8 @@ En tant qu'utilisateur je veux avoir accès à une page afin d’acheter mon/mes
 Difficulté : abordable
 Temps de travail estimé : 20h
 
+## Complexité de l'US :
+Cette US semble assez complexe a réaliser du a l'implémentation du au système d'achat des tickets qui est lié a la base de donnée (mangoDB) 
 
 ## description :
 Accessible depuis la page des navigation, la page contiendra différentes formules pour accéder au festival, le tout sera lié a la db pour savoir la quantité de place restante pour ne pas vendre des places qui n’existe pas.
