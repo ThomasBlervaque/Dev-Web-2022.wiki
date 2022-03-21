@@ -20,7 +20,7 @@ A tester :
 
 
 ## maquette :
-![image](https://imgur.com/a/V8MzrcY)
+[image](https://imgur.com/a/V8MzrcY)
 
 ## critères d’acceptation :
 
