@@ -22,3 +22,5 @@
 
 7. [US8: ModifAdminLine-up (Thomas Blervaque) Moyenne Importance](https://github.com/ThomasBlervaque/Dev-Web-2022/wiki/US8:-Page-de-modification-de-line-up-(Admin)) En tant qu’administrateur je souhaite pouvoir accéder à une page pour modifier la line-up existante. 
 
+8. [US : Page achat des tickets](https://github.com/ThomasBlervaque/Dev-Web-2022/wiki/US-Page-achat-des-tickets) En tant qu'utilisateur je veux avoir accès à une page afin d’acheter mon/mes ticket(s) pour le festival
+
