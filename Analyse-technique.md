@@ -31,7 +31,8 @@
 
 3. Diagramme de classes UML
 
-![image](https://user-images.githubusercontent.com/93136077/159259402-c4f374a7-0d8e-40f1-a7d4-3d461387219a.png)
+![image](https://user-images.githubusercontent.com/93136077/159262232-9809765a-9acd-4635-97b7-48298fc89d74.png)
+
 La table Groupe hérite de la table Membre car un membre appartient à un groupe. Il y a une relation qui lien la table groupe et Genre Musical.
 La table réservation a une relation avec un Festivalier(e) qui a à son tour une relation avec la table Genre Musical.
 Anime  a une relation avec la table Groupe et Scène afin de déterminer la date de scène d'un groupe donné.
