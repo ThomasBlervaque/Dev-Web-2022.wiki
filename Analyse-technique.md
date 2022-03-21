@@ -47,6 +47,16 @@
 # Base de données : MongoDB
 
 1. Justification du choix 
+MongoDB est de la famille des langages NoSQL. La ou le SQL utilise un système de table  et de relations complexes MongoDB fonctionne assez simplement. Il est adapté pour les startup. MongoDB permet:
+- une orientation documents
+- d'excellentes performances
+- une très bonne scalabilité
+- un système totalement dynamique
+- des données hétérogènes
+- très bonne flexibilité
+- un système de gestion en JSON et BSON (JSON Binaire)
+- un système de recherches et de modifications aussi bon que le SQL
+- des excellentes performances par rapport au cloud. AWS, Google Cloud et Azure proposent des solutions pour implémenter MongoDB très facilement
 
 
 
