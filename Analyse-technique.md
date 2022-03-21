@@ -2,8 +2,8 @@
 
 ![image](https://user-images.githubusercontent.com/93136077/158988069-a3d2988e-f40c-466d-bd05-922e0c27901d.png)
 
-[Explication textuelle du schéma]
-
+Les services React interagissent avec le router NodeJs via des requêtes HTTP, ensuite Nodejs (Express) va récupérer les données nécessaires pour le frontend dans la base de donnée via Mongoose et le renvoyer vers le frontend via une autre requête Http 
+ 
 # Backend
 
 **NodeJs**
