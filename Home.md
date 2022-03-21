@@ -42,12 +42,12 @@ Deux réunions par semaine, une le mercredi et une le week-end.
 
 ## Git 
 
-Nous avons 
+Nous fonctionnons avec deux branches, la main et la website, nous codons sur la website et lorsque nous avons fini d'implémenter une us nous checkons si celle ci fonctionne bien et nous la pushons sur le main.
 
 ## Gestionnaire de tâches
 
-Nous utilisons 
+Nous utilisons trello comme gestionnaire.
 
 ## Autres outils
 
-[Quels autres outils ont été utilisés?  Pourquoi?]
+Clokify pour voir la durée de travail de chacun.
