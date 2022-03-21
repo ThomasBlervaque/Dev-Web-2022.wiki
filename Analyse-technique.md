@@ -31,7 +31,8 @@
 
 3. Diagramme de classes UML
 
-[Diagramme de classes] 
+![image](https://user-images.githubusercontent.com/93136077/159259402-c4f374a7-0d8e-40f1-a7d4-3d461387219a.png)
+
 [Explication textuelle du diagramme de classes]
 
 4. Fonctionnement
