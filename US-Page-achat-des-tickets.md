@@ -20,7 +20,8 @@ A tester :
 
 
 ## maquette :
-[image](https://imgur.com/a/V8MzrcY)
+<img width="505" alt="Capture d’écran 2022-03-21 à 11 15 28" src="https://user-images.githubusercontent.com/99662408/159264089-0f1b5396-ff67-467e-b19e-1145a71673d8.png">
+
 
 ## critères d’acceptation :
 
