@@ -46,7 +46,7 @@ Nous fonctionnons avec deux branches, la main et la website, nous codons sur la 
 
 ## Gestionnaire de tâches
 
-Nous utilisons trello comme gestionnaire.
+Nous utilisons trello comme gestionnaire tâches, nous avons créé 5 listes (Tâches Techniques, Liste US, A faire, En cours, A valider) et nous avons créé des cartes pour chaques US avant leurs degrés d'importance, et les étudiants associés à ces US. 
 
 ## Autres outils
 
