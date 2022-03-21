@@ -61,6 +61,17 @@ Aucune librairies n'est nécessaire pour implémenter cette US.
 ## Impact sur la DB
 
 Cette US utilisera la DB en lecture pour récupérer les images présentent sur la page d'accueil.
+# Valeur d'importance
+
+Cette US est très importante car c'est la première sur laquelle l'utilisateur arrivera, elle permettra de naviguer sur le site web. 
+ 
+# Complexité de l'US
+
+Cette US n'est pas très complexe à réalisé car elle n'a besoin que d'afficher des images et du textes.
+ 
+## Estimation du temps  
+
+J'estime qu'il faudrait 6 heures en moyenne pour réaliser cette US
 
 # Découpage en tâches
 
@@ -68,6 +79,3 @@ Cette US utilisera la DB en lecture pour récupérer les images présentent sur 
 - Tâche 2
 ... 
 
-+ Estimation du temps de réalisation
-
-Cette US devrait mettre 6 heures à être réalisé
