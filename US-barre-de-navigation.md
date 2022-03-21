@@ -19,3 +19,8 @@ Ces partie seront cliquable et renverront vers leurs page respective afin de per
 - chaque partie doit pouvoir détecté un click de l’utilisateur .
 - une fois cliquées , l’utilisateur sera redirigée vers une autre page.
 - si l’utilisateur clic sur le lien de la page qu’il consulte actuellement , rien se passe.  
+
+## estimation du travail à fournir 
+- présence d'une liste le lien en haut de page (15min)
+- avoir les liens cliquables qui renvoient vers des pages differentes (1h)
+- bandeau delimitées en cases  (+ ajout du css) (2h) 
