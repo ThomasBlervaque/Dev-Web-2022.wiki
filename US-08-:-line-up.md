@@ -16,6 +16,11 @@ cette page sera accessible depuis la barre de tache en haut de l'écran et conti
 - la salle ,
 - ...
 
+##  Maquette
+
+![maquette line-up](https://user-images.githubusercontent.com/64147824/159277899-08128f3c-4629-44e9-91a4-c154086af5b0.png)
+
+
 ## critere d'acceptation:
 
 - l'acces a cette page de necessite pas de se creer un compte 
