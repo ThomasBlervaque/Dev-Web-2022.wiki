@@ -10,7 +10,11 @@ Le panier permet de voir les différentes informations à savoir le ou les numé
 Après l'achat de ticket je peux avoir accès au panier en cliquant sur l'icône qui se trouve en haut à droite de ma page. Cela m'emmène sur la page contenant la description des tickets achetés. Sur chaque ligne se trouve la description du ticket, le prix unitaire, la quantité et le total en fonction de la quantité achetée. Juste en dessous de la liste de pou des tickets achetés se trouve le total de mon achat, réduction et le total de tout l'achat.
 Tout en bas du formulaire se trouve le bouton checkout qui permet  d'accéder à un autre formulaire pour les informations personnelles et pour la payement
 
-## Critères d'acceptation:
+## Estimation de l'US
+Cette US est plus que nécessaire Elle demandera beaucoup de travail il va falloir dans un premier temps vérifier les achat et ensuite valider le panier
+J'aurai besoin de pour pouvoir mener à bien cette US à son implémentation
+
+# Critères d'acceptation:
 -Avant d'avoir accès au panier il faut au préalable acheter de ou des tickets. Au cas échéant le panier est vide et le total sera de 0 Euro. 
 
 ## Maquette AccesPanier
