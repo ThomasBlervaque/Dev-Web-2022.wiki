@@ -13,6 +13,6 @@ Tout en bas du formulaire se trouve le bouton checkout qui permet  d'accéder à
 ## Critères d'acceptation:
 -Avant d'avoir accès au panier il faut au préalable acheter de ou des tickets. Au cas échéant le panier est vide et le total sera de 0 Euro. 
 
-##Maquette AccesPanier
+## Maquette AccesPanier
 ![image](https://user-images.githubusercontent.com/93136077/160350624-66011974-0d5b-44ce-890a-3dd55d8339ff.png)
 
