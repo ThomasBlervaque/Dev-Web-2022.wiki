@@ -11,8 +11,8 @@ Après l'achat de ticket je peux avoir accès au panier en cliquant sur l'icône
 Tout en bas du formulaire se trouve le bouton checkout qui permet  d'accéder à un autre formulaire pour les informations personnelles et pour la payement
 
 ## Estimation de l'US
-Cette US est plus que nécessaire Elle demandera beaucoup de travail il va falloir dans un premier temps vérifier les achat et ensuite valider le panier
-J'aurai besoin de pour pouvoir mener à bien cette US à son implémentation
+Cette US est plus que nécessaire pour le client car cela permet le payement. Elle demandera beaucoup de travail il va falloir dans un premier temps vérifier les achats et ensuite valider le panier
+J'aurai besoin de 4h pour pouvoir mener à bien cette US jusqu'à son implémentation
 
 # Critères d'acceptation:
 -Avant d'avoir accès au panier il faut au préalable acheter de ou des tickets. Au cas échéant le panier est vide et le total sera de 0 Euro. 
