@@ -20,10 +20,10 @@
 
 ## Bilan Blervaque Thomas
 
-[Lien vers la description de l'US implémentée]
+Lien vers la description de l'US implémentée
 https://github.com/ThomasBlervaque/Dev-Web-2022/wiki/US-08-:-line-up
 
-[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
+Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... 
 La page line-up affiche bien les groupes présents au festival, les différents groupes sont séparés par scène et par jour.
 Toutes les informations ne sont pas encore présente ( Descriptif, style musicaux ) et la page ne va pas encore chercher les informations sur la base de donnée.
 
