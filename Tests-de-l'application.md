@@ -1,16 +1,14 @@
 # Présentation globale des tests
 
-[Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
+Test unitaire : Jest, librairie de test react
+Test d'intégration: Jest, librairie de test react
+Test end to end : Cypress
 
 ## Tests unitaires : Bilan
 
-[A indiquer : 
-- le nombre de test, 
-- la méthodologie pour le choix des valeurs d'input, 
-- les tableaux input/output utilisés pour construire les tests 
-- si possible la couverture des tests concernés.  
-- Le lien vers le code des tests en question
-]
+Nous utilisons comme outil la librairie de test react et jest.
+Pour l'instant 5 test unitaires ont été réalisés
+Nous vérifions la présence de formulaire vide, qu'une page se charge avec une valeur 0 à ses compteurs, qu'un bouton d'incrémentation fonctionne
 
 ## Tests d'intégration : Bilan 
 
@@ -19,11 +17,15 @@
 
 ## Tests end-to-end : Bilan 
 
-[Idem] 
+1 seul test end-to-end pour l'instant.
+Vérification de l'envoie du formulaire d'inscription sur la base de donnée
 
 ## Bilan général des tests
 
 [Analyse de la qualité de la validation du projet]
+Nous pouvons faire plus de test unitaires
+Aucun test d'intégration n'a été fait
+Nous pouvons rajouter 1 ou 2 test end-to-end
 
 # Tests individuels
 
