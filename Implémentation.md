@@ -10,13 +10,22 @@
 
 [Descriptions des fonctionnalités réalisées aux différentes étapes du projet (ex : MVP, sprint 1, ...), type "release notes"]
 
+MVP : Nous avons réalisé la page d'accueil avec une barre de navigation fonctionnelle 
+Sprint 1 : Nous avons créé le backend et une connexion à la base de donnée 
+Sprint 2 : Nous avons créé l'inscription et l'avons relié à la db 
+Sprint 3 : Nous avons créé des test unitaires ainsi qu'un test end-to-end, nous avons aussi créé la connexion et relié à la db 
+
 ## Historique de conception
 
 [Explications de l'évolution éventuelle des choix de conception au cours du projet.  Par ex : Changement d'architecture, modification de certains choix technologiques, refactoring approfondi, ... ]
 
+Aucun changement de technologie n'a été effectué pour l'instant dans le projet 
+
 ## Bugs résiduels / dette technique
 
 [Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées.]
+
+Le design du site web n'est pas correct, la page achat des tickets n'est pas fonctionnel.
 
 # Bilan des implémentations individuelles d'US
 
