@@ -32,6 +32,11 @@ Nous pouvons rajouter 1 ou 2 test end-to-end
 ## Etudiant 1
 
 [Bilan personnel de la réalisation des tests de l'US implémentée. ]
+un test end-to-end de l'inscription a été fait et fonctionne, un test sur la présence du bouton vendredi pour la line-up fonctionne, test des boutons d'ajout et de suppression de ticket dans le panier fonctionne
+
 [Lien vers le code de test produit par l'étudiant]
+https://github.com/ThomasBlervaque/Dev-Web-2022/blob/website/frontend/src/App.test.js
+https://github.com/ThomasBlervaque/Dev-Web-2022/blob/website/frontend/cypress/integration/inscription_test.js
 [Tableau de valeurs input/output utilisés pour chaque test]
+
 
