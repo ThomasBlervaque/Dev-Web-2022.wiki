@@ -2,7 +2,8 @@
 
 [Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]
 
-
+Nous déclarons nos variables en camelCase et nos fonctions et classes avec une majuscule 
+Nous utilisons ESLINT comme linter.
 
 # Bilan global de la réalisation
 
@@ -12,8 +13,8 @@
 
 MVP : Nous avons réalisé la page d'accueil avec une barre de navigation fonctionnelle 
 Sprint 1 : Nous avons créé le backend et une connexion à la base de donnée 
-Sprint 2 : Nous avons créé l'inscription et l'avons relié à la db 
-Sprint 3 : Nous avons créé des test unitaires ainsi qu'un test end-to-end, nous avons aussi créé la connexion et relié à la db 
+Sprint 2 : Nous avons créé l'inscription et l'avons relié à la db, ainsi que la page d'accueil et la page line-up
+Sprint 3 : Nous avons créé des test unitaires ainsi qu'un test end-to-end
 
 ## Historique de conception
 
@@ -24,6 +25,8 @@ Aucun changement de technologie n'a été effectué pour l'instant dans le proje
 ## Bugs résiduels / dette technique
 
 [Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées.]
+
+Problème avec le hashage du mot de passe lors de la connexion. 
 
 Le design du site web n'est pas correct, la page achat des tickets n'est pas fonctionnel.
 
