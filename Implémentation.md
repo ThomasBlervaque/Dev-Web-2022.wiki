@@ -43,6 +43,7 @@ https://github.com/ThomasBlervaque/Dev-Web-2022/wiki/US-08-:-line-up
 La page line-up affiche bien les groupes présents au festival, les différents groupes sont séparés par scène et par jour.
 Toutes les informations ne sont pas encore présente ( Descriptif, style musicaux ) et la page ne va pas encore chercher les informations sur la base de donnée.
 
-## Bilan [nom étud. 2]
+## Bilan [Serge KOUVAHE]
+La page d'achat de ticket est en cours de développement
 
 ... 
