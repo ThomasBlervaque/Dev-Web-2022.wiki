@@ -89,7 +89,8 @@ MongoDB est une base de données NoSQL. Cela signifie que l'on ne peut pas utili
 
 3. Organisation du code
 
-![image](https://user-images.githubusercontent.com/64147824/159177333-96e95e94-7014-4aaa-af0f-17f611dc4b07.png)
+![image](https://user-images.githubusercontent.com/93136077/168539197-ee37967d-9fb7-414f-8098-2cdc876b1e82.png)
+
 
 4. Apparence
 
