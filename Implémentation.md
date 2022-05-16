@@ -43,7 +43,10 @@ https://github.com/ThomasBlervaque/Dev-Web-2022/wiki/US-08-:-line-up
 La page line-up affiche bien les groupes présents au festival, les différents groupes sont séparés par scène et par jour.
 Toutes les informations ne sont pas encore présente ( Descriptif, style musicaux ) et la page ne va pas encore chercher les informations sur la base de donnée.
 
+[Lien vers la description de l'US implémentée]
+
+
 ## Bilan [Serge KOUVAHE]
-La page d'achat de ticket est en cours de développement
+La page d'achat de ticket est en cours de développement. Cette page accuse un grand retard car nous avons eu un problème avec la base de données MongoDb. Finalement nous avons trouvé une alternative pour pouvoir juguler ce problème
 
 ... 
