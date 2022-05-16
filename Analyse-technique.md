@@ -26,7 +26,8 @@ Les services React interagissent avec le router NodeJs via des requêtes HTTP, e
 2. Organisation du code
 
 
-![image](https://user-images.githubusercontent.com/64147824/159177278-1eaa95da-c142-48e9-8b03-3ddb2b1eb9c3.png)
+![image](https://user-images.githubusercontent.com/93136077/168539401-14c37fc3-09a9-4da2-98e9-cab10add55fe.png)
+
 
 
 3. Diagramme de classes UML
