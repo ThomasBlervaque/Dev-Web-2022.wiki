@@ -30,7 +30,7 @@ L’objectif de notre projet est d’offrir un site web pour le festival du Rock
 
 * [Gestionnaire de tâches](https://trello.com/b/7Rjfb4zk/devweb2022)
 * [Gestionnaire de temps](https://app.clockify.me/reports/summary?start=2022-02-28T00:00:00.000Z&end=2022-03-06T23:59:59.999Z)
-* [Vidéo de présentation du projet final](https://url_to_fill)
+* [Vidéo de présentation du projet final](https://youtu.be/64lXfmCZMt8)
 * ... 
 
 # Organisation du groupe
